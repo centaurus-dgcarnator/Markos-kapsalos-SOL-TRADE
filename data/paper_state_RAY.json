@@ -1,12 +1,6 @@
 {
-  "cash_usd": 952.4733098545512,
-  "position": {
-    "entry_price": 1.2778870774443618,
-    "size_token": 39.127087895743244,
-    "size_usd": 50.0,
-    "opened_at": "2026-12-24T08:36:20Z",
-    "highest_price": 1.2778870774443618
-  },
+  "cash_usd": 1006.1793901375274,
+  "position": null,
   "trades": [
     {
       "opened_at": "2026-12-18T15:54:47Z",
@@ -20,6 +14,19 @@
       "proceeds_usd": 52.47,
       "pnl_usd": 2.47,
       "pnl_pct": 4.95
+    },
+    {
+      "opened_at": "2026-12-24T08:36:20Z",
+      "closed_at": "2026-12-25T08:49:58Z",
+      "side": "SELL",
+      "reason": "TAKE-PROFIT +7.57%",
+      "entry_price": 1.277887,
+      "exit_price": 1.372606,
+      "size_token": 39.127088,
+      "size_usd": 50.0,
+      "proceeds_usd": 53.71,
+      "pnl_usd": 3.71,
+      "pnl_pct": 7.41
     }
   ],
   "started_at": "2026-11-13T16:51:26Z"
