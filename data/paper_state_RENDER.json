@@ -1,6 +1,12 @@
 {
-  "cash_usd": 995.9334301941713,
-  "position": null,
+  "cash_usd": 945.9334301941713,
+  "position": {
+    "entry_price": 1.0582816599902962,
+    "size_token": 47.24640130346629,
+    "size_usd": 50.0,
+    "opened_at": "2026-12-26T01:39:55Z",
+    "highest_price": 1.0582816599902962
+  },
   "trades": [
     {
       "opened_at": "2026-11-28T04:39:39Z",
