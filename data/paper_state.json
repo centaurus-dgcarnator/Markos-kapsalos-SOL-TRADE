@@ -1,12 +1,6 @@
 {
-  "cash_usd": 945.4718986324087,
-  "position": {
-    "entry_price": 60.39574926210571,
-    "size_token": 0.8278728322917198,
-    "size_usd": 50.0,
-    "opened_at": "2026-12-24T08:36:18Z",
-    "highest_price": 60.39574926210571
-  },
+  "cash_usd": 994.1932086359022,
+  "position": null,
   "trades": [
     {
       "opened_at": "2026-12-01T03:00:01Z",
@@ -33,6 +27,19 @@
       "proceeds_usd": 47.66,
       "pnl_usd": -2.34,
       "pnl_pct": -4.68
+    },
+    {
+      "opened_at": "2026-12-24T08:36:18Z",
+      "closed_at": "2026-12-29T20:21:42Z",
+      "side": "SELL",
+      "reason": "EMA12 κατέβηκε κάτω από EMA26, RSI=45.5",
+      "entry_price": 60.395749,
+      "exit_price": 58.8512,
+      "size_token": 0.827873,
+      "size_usd": 50.0,
+      "proceeds_usd": 48.72,
+      "pnl_usd": -1.28,
+      "pnl_pct": -2.56
     }
   ],
   "started_at": "2026-11-05T07:15:52Z"
